@@ -83,10 +83,7 @@ const localBusinessList = [
   },
   'Internet Cafe',
   'Library',
-  {
-    optgroup: 'Lodging',
-    list: ['Lodging Business', 'Bed And Breakfast', 'Hostel', 'Hotel', 'Motel']
-  },
+  // Lodging types are in the dedicated lodgingBusiness schema type
   {
     optgroup: 'Medical/Dental',
     list: [
