@@ -1,6 +1,6 @@
 # @operationnation/sanity-plugin-schema-markup
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 (6.27 or later) and v7** plugin.
 
 # What it is
 

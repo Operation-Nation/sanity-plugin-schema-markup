@@ -1,6 +1,9 @@
 import { convertToSchemaType } from '../src/utils/convertToSchemaType';
 import { Pattern } from '../src/config';
 
+// sanity is ESM-only, which Jest's CommonJS runtime can't load; defineType is an identity function
+jest.mock('sanity', () => ({ defineType: (schema: unknown) => schema }));
+
 describe('convertToSchemaType', () => {
   it('should convert a Pattern object to a Sanity schema type', () => {
     const pattern: Pattern = {
